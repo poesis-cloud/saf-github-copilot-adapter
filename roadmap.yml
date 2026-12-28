@@ -1,0 +1,7 @@
+scope: product
+name: SAF GitHub Copilot Adapter
+repos: [saf-github-copilot-adapter]
+milestones:
+  - version: v0.1.0
+    current: true
+  - version: v1.0.0
