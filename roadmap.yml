@@ -9,4 +9,6 @@ milestones:
       - https://github.com/poesis-cloud/saf-github-copilot-adapter/issues/2
       - https://github.com/poesis-cloud/saf-github-copilot-adapter/issues/3
       - https://github.com/poesis-cloud/saf-github-copilot-adapter/issues/4
+  - version: v1.0.0-beta.1
+    due: "2027-03-15"
   - version: v1.0.0
