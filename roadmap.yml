@@ -3,5 +3,10 @@ name: SAF GitHub Copilot Adapter
 repos: [saf-github-copilot-adapter]
 milestones:
   - version: v0.1.0
+  - version: v1.0.0-alpha.1
     current: true
+    features:
+      - https://github.com/poesis-cloud/saf-github-copilot-adapter/issues/2
+      - https://github.com/poesis-cloud/saf-github-copilot-adapter/issues/3
+      - https://github.com/poesis-cloud/saf-github-copilot-adapter/issues/4
   - version: v1.0.0
